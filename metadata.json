@@ -1,0 +1,6 @@
+{
+  "name": "BRAIN MASTER – Akili Kwanza",
+  "description": "Offline-first bilingual (Kiswahili & English) brain training PWA with six procedurally generated cognitive games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
